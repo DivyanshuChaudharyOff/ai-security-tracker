@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-27T12:55:43.873187+00:00",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T12:07:28.083679+00:00",
   "counts": {
-    "nvd_cves": 3,
-    "kev_total": 1805,
+    "nvd_cves": 5,
+    "kev_total": 1808,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -11,6 +11,20 @@
     "hn_stories": 10
   },
   "top_cves": [
+    {
+      "id": "CVE-2026-138027",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138027",
+      "score": 7.5,
+      "severity": "HIGH",
+      "summary": "Bagel (bagel-mcp) before 2.5.5 exposes unsandboxed DuckDB SQL execution through the read-only annotated query_messages MCP tool, allowing file access and networ"
+    },
+    {
+      "id": "CVE-2026-138028",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138028",
+      "score": 7.5,
+      "severity": "HIGH",
+      "summary": "Bagel (bagel-mcp) before 2.5.5 contains an argument injection vulnerability in RsyncFilesToLocalDirectory that allows attackers to inject rsync options because "
+    },
     {
       "id": "CVE-2026-136453",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136453",
@@ -1642,6 +1656,7 @@
     "CVE-2026-116779",
     "CVE-2026-118527",
     "CVE-2026-119977",
+    "CVE-2026-120705",
     "CVE-2026-123039",
     "CVE-2026-123158",
     "CVE-2026-123218",
@@ -1650,6 +1665,7 @@
     "CVE-2026-125350",
     "CVE-2026-12569",
     "CVE-2026-1281",
+    "CVE-2026-129243",
     "CVE-2026-129448",
     "CVE-2026-131914",
     "CVE-2026-132165",
@@ -1663,6 +1679,7 @@
     "CVE-2026-133968",
     "CVE-2026-1340",
     "CVE-2026-134624",
+    "CVE-2026-136716",
     "CVE-2026-15409",
     "CVE-2026-15410",
     "CVE-2026-1603",
