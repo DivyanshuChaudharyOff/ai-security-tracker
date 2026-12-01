@@ -1,50 +1,50 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:10:34.085840+00:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T21:46:41.010071+00:00",
   "counts": {
-    "nvd_cves": 5,
-    "kev_total": 1808,
+    "nvd_cves": 12,
+    "kev_total": 1810,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
-    "arxiv_papers": 10,
+    "arxiv_papers": 0,
     "hn_stories": 10
   },
   "top_cves": [
     {
-      "id": "CVE-2026-138027",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138027",
-      "score": 7.5,
+      "id": "CVE-2026-141342",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141342",
+      "score": 8.8,
       "severity": "HIGH",
-      "summary": "Bagel (bagel-mcp) before 2.5.5 exposes unsandboxed DuckDB SQL execution through the read-only annotated query_messages MCP tool, allowing file access and networ"
+      "summary": "HoloViz Lumen through 1.4.0 contains a remote code execution vulnerability that allows dashboard viewers or Lumen AI chat users to run Python code by submitting"
     },
     {
-      "id": "CVE-2026-138028",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138028",
-      "score": 7.5,
+      "id": "CVE-2026-139103",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139103",
+      "score": 8.1,
       "severity": "HIGH",
-      "summary": "Bagel (bagel-mcp) before 2.5.5 contains an argument injection vulnerability in RsyncFilesToLocalDirectory that allows attackers to inject rsync options because "
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: eth: bnxt: don't leak buffers when XDP agg buffer allocation fails If a replacement agg buff"
     },
     {
-      "id": "CVE-2026-136453",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136453",
-      "score": 6.5,
-      "severity": "MEDIUM",
-      "summary": "browser-use before 1.0.0 contains an allowlist bypass vulnerability in the SecurityWatchdog's _is_url_match function that allows attackers to bypass domain rest"
+      "id": "CVE-2026-140365",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140365",
+      "score": 8.1,
+      "severity": "HIGH",
+      "summary": "ARTEX 0.4.0 before 0.5.1 lacks rate limiting, lockout, or backoff on POST /api/auth/login and accepts 8-character admin passwords. Remote unauthenticated attack"
     },
     {
-      "id": "CVE-2026-132255",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132255",
-      "score": 6.5,
-      "severity": "MEDIUM",
-      "summary": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. From 0.3.4 before 0.11.0, LLM and oth"
+      "id": "CVE-2026-140422",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140422",
+      "score": 8.1,
+      "severity": "HIGH",
+      "summary": "ARTEX 0.4.0 before 0.5.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to claim the admin account by calling the "
     },
     {
-      "id": "CVE-2026-136452",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136452",
-      "score": 6.1,
-      "severity": "MEDIUM",
-      "summary": "browser-use before 1.0.0 contains a URL parser differential vulnerability in SecurityWatchdog that allows attackers to bypass allowed_domains, prohibited_domain"
+      "id": "CVE-2026-139218",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139218",
+      "score": 7.8,
+      "severity": "HIGH",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: tipc: fix use-after-free of broadcast reception link at node release When the last reference"
     }
   ],
   "kev_ids": [
@@ -1662,6 +1662,7 @@
     "CVE-2026-123218",
     "CVE-2026-123890",
     "CVE-2026-124194",
+    "CVE-2026-125160",
     "CVE-2026-125350",
     "CVE-2026-12569",
     "CVE-2026-1281",
@@ -1795,6 +1796,7 @@
     "CVE-2026-59822",
     "CVE-2026-60004",
     "CVE-2026-60137",
+    "CVE-2026-61500",
     "CVE-2026-63030",
     "CVE-2026-63077",
     "CVE-2026-64849",
@@ -1861,7 +1863,7 @@
     "nvd": "ok",
     "kev": "ok",
     "osv": "no new advisories in window",
-    "arxiv": "ok",
+    "arxiv": "failed",
     "hn": "ok"
   }
 }
