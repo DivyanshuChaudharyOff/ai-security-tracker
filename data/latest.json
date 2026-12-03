@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T21:46:41.010071+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:53:02.516627+00:00",
   "counts": {
     "nvd_cves": 12,
     "kev_total": 1810,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
-    "arxiv_papers": 0,
+    "arxiv_papers": 10,
     "hn_stories": 10
   },
   "top_cves": [
@@ -1863,7 +1863,7 @@
     "nvd": "ok",
     "kev": "ok",
     "osv": "no new advisories in window",
-    "arxiv": "failed",
+    "arxiv": "ok",
     "hn": "ok"
   }
 }
