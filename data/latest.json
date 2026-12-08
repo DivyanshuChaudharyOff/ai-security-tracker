@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T13:58:53.222157+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:45:57.119440+00:00",
   "counts": {
     "nvd_cves": 12,
-    "kev_total": 1814,
+    "kev_total": 1815,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -11,6 +11,13 @@
     "hn_stories": 10
   },
   "top_cves": [
+    {
+      "id": "CVE-2026-145672",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+      "score": 10.0,
+      "severity": "CRITICAL",
+      "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability "
+    },
     {
       "id": "CVE-2026-141342",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141342",
@@ -24,13 +31,6 @@
       "score": 8.8,
       "severity": "HIGH",
       "summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: mac80211: drain link readers before stopping removed links Removing an MLO link can le"
-    },
-    {
-      "id": "CVE-2026-139103",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139103",
-      "score": 8.1,
-      "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: eth: bnxt: don't leak buffers when XDP agg buffer allocation fails If a replacement agg buff"
     },
     {
       "id": "CVE-2026-140365",
@@ -1682,6 +1682,7 @@
     "CVE-2026-134624",
     "CVE-2026-136716",
     "CVE-2026-139934",
+    "CVE-2026-145693",
     "CVE-2026-15409",
     "CVE-2026-15410",
     "CVE-2026-1603",
