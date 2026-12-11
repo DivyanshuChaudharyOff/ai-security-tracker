@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T18:44:02.413237+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:57:46.237351+00:00",
   "counts": {
     "nvd_cves": 12,
-    "kev_total": 1824,
+    "kev_total": 1825,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -17,13 +17,6 @@
       "score": 10.0,
       "severity": "CRITICAL",
       "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability "
-    },
-    {
-      "id": "CVE-2026-145153",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
-      "score": 8.1,
-      "severity": "HIGH",
-      "summary": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that w"
     },
     {
       "id": "CVE-2026-65955",
@@ -45,6 +38,13 @@
       "score": 6.5,
       "severity": "MEDIUM",
       "summary": "markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supp"
+    },
+    {
+      "id": "CVE-2026-146595",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595",
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provid"
     }
   ],
   "kev_ids": [
@@ -1640,6 +1640,7 @@
     "CVE-2026-105133",
     "CVE-2026-105134",
     "CVE-2026-10520",
+    "CVE-2026-105519",
     "CVE-2026-106931",
     "CVE-2026-109618",
     "CVE-2026-109619",
