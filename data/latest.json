@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T19:57:46.237351+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T18:43:16.301189+00:00",
   "counts": {
     "nvd_cves": 12,
-    "kev_total": 1825,
+    "kev_total": 1826,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -33,18 +33,18 @@
       "summary": "llm-d-router 0.4.0 through 1.1.0 contains a server-side request forgery vulnerability in the P/D routing sidecar because --enable-ssrf-protection defaults to fa"
     },
     {
-      "id": "CVE-2026-145358",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145358",
-      "score": 6.5,
-      "severity": "MEDIUM",
-      "summary": "markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supp"
-    },
-    {
       "id": "CVE-2026-146595",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595",
       "score": 6.5,
       "severity": "MEDIUM",
       "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provid"
+    },
+    {
+      "id": "CVE-2026-77304",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304",
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "summary": "LLM Council is a multi-LLM council system with peer review and synthesis. From 0.22.0 until 0.39.0, verify() reads files from a Git snapshot and sends their con"
     }
   ],
   "kev_ids": [
@@ -1686,6 +1686,7 @@
     "CVE-2026-136716",
     "CVE-2026-136858",
     "CVE-2026-139934",
+    "CVE-2026-140097",
     "CVE-2026-142748",
     "CVE-2026-144435",
     "CVE-2026-145693",
