@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T18:43:16.301189+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T18:11:41.912691+00:00",
   "counts": {
     "nvd_cves": 12,
     "kev_total": 1826,
@@ -11,13 +11,6 @@
     "hn_stories": 10
   },
   "top_cves": [
-    {
-      "id": "CVE-2026-145672",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
-      "score": 10.0,
-      "severity": "CRITICAL",
-      "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability "
-    },
     {
       "id": "CVE-2026-65955",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65955",
@@ -45,6 +38,13 @@
       "score": 5.3,
       "severity": "MEDIUM",
       "summary": "LLM Council is a multi-LLM council system with peer review and synthesis. From 0.22.0 until 0.39.0, verify() reads files from a Git snapshot and sends their con"
+    },
+    {
+      "id": "CVE-2026-149075",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149075",
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "summary": "Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters wi"
     }
   ],
   "kev_ids": [
