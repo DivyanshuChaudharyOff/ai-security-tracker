@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T18:11:41.912691+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T19:51:27.850047+00:00",
   "counts": {
-    "nvd_cves": 12,
+    "nvd_cves": 10,
     "kev_total": 1826,
     "kev_recent": 8,
     "kev_ai_matches": 0,
@@ -26,13 +26,6 @@
       "summary": "llm-d-router 0.4.0 through 1.1.0 contains a server-side request forgery vulnerability in the P/D routing sidecar because --enable-ssrf-protection defaults to fa"
     },
     {
-      "id": "CVE-2026-146595",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595",
-      "score": 6.5,
-      "severity": "MEDIUM",
-      "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provid"
-    },
-    {
       "id": "CVE-2026-77304",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304",
       "score": 5.3,
@@ -45,6 +38,13 @@
       "score": 5.3,
       "severity": "MEDIUM",
       "summary": "Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters wi"
+    },
+    {
+      "id": "CVE-2026-150261",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261",
+      "score": 5.0,
+      "severity": "MEDIUM",
+      "summary": "Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-accou"
     }
   ],
   "kev_ids": [
