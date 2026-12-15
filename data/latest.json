@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T19:51:27.850047+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T23:36:56.407018+00:00",
   "counts": {
     "nvd_cves": 10,
-    "kev_total": 1826,
+    "kev_total": 1828,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -12,6 +12,13 @@
   },
   "top_cves": [
     {
+      "id": "CVE-2026-151927",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927",
+      "score": 7.5,
+      "severity": "HIGH",
+      "summary": "BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server's container and PID namespace, allowing agent shell code to read server secrets "
+    },
+    {
       "id": "CVE-2026-65955",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-65955",
       "score": 7.3,
@@ -19,18 +26,11 @@
       "summary": "Elida is a session-aware reverse proxy for AI agents. Prior to 0.14.2, cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding t"
     },
     {
-      "id": "CVE-2026-147571",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147571",
-      "score": 7.2,
-      "severity": "HIGH",
-      "summary": "llm-d-router 0.4.0 through 1.1.0 contains a server-side request forgery vulnerability in the P/D routing sidecar because --enable-ssrf-protection defaults to fa"
-    },
-    {
-      "id": "CVE-2026-77304",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304",
-      "score": 5.3,
+      "id": "CVE-2026-135413",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135413",
+      "score": 5.9,
       "severity": "MEDIUM",
-      "summary": "LLM Council is a multi-LLM council system with peer review and synthesis. From 0.22.0 until 0.39.0, verify() reads files from a Git snapshot and sends their con"
+      "summary": "An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent"
     },
     {
       "id": "CVE-2026-149075",
@@ -1663,6 +1663,7 @@
     "CVE-2026-123158",
     "CVE-2026-123218",
     "CVE-2026-123890",
+    "CVE-2026-123903",
     "CVE-2026-124194",
     "CVE-2026-125160",
     "CVE-2026-125350",
@@ -1687,6 +1688,7 @@
     "CVE-2026-136858",
     "CVE-2026-139934",
     "CVE-2026-140097",
+    "CVE-2026-142119",
     "CVE-2026-142748",
     "CVE-2026-144435",
     "CVE-2026-145693",
