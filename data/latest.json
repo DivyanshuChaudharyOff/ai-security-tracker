@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T23:36:56.407018+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T14:44:10.255178+00:00",
   "counts": {
-    "nvd_cves": 10,
+    "nvd_cves": 11,
     "kev_total": 1828,
     "kev_recent": 8,
     "kev_ai_matches": 0,
