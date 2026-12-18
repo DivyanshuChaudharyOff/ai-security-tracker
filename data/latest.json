@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T10:17:26.609020+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:57:12.349695+00:00",
   "counts": {
     "nvd_cves": 12,
-    "kev_total": 1850,
+    "kev_total": 1853,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -12,39 +12,39 @@
   },
   "top_cves": [
     {
-      "id": "CVE-2026-151927",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927",
-      "score": 7.5,
+      "id": "CVE-2026-146010",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146010",
+      "score": 8.2,
       "severity": "HIGH",
-      "summary": "BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server's container and PID namespace, allowing agent shell code to read server secrets "
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: fix dummy mapping of overlapping segments An MPTCP socket that has fallen back to TCP"
     },
     {
-      "id": "CVE-2026-154377",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154377",
-      "score": 6.5,
-      "severity": "MEDIUM",
-      "summary": "AxonHub before 1.0.0-rc.6 contains a missing authorization vulnerability that allows authenticated users to read other projects' RequestExecution data by queryi"
+      "id": "CVE-2026-146221",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146221",
+      "score": 8.1,
+      "severity": "HIGH",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not pass a BPF reqsk to an MPTCP listener A slab-out-of-bounds write and a panic can"
     },
     {
-      "id": "CVE-2026-135413",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135413",
-      "score": 5.9,
-      "severity": "MEDIUM",
-      "summary": "An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent"
+      "id": "CVE-2026-145930",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930",
+      "score": 7.8,
+      "severity": "HIGH",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the op"
     },
     {
-      "id": "CVE-2026-150261",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261",
-      "score": 5.0,
-      "severity": "MEDIUM",
-      "summary": "Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-accou"
+      "id": "CVE-2026-146197",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146197",
+      "score": 7.8,
+      "severity": "HIGH",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: hugetlbfs: fix unmapping folios from private VMAs hugetlb_unmap_file_folio() assumes vm_priv"
     },
     {
-      "id": "CVE-2026-87001",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87001",
-      "score": 4.7,
-      "severity": "MEDIUM",
-      "summary": "OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content"
+      "id": "CVE-2026-146206",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146206",
+      "score": 7.7,
+      "severity": "HIGH",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: openvswitch: make transport checksums writable OVS can still rewrite an IP address afte"
     }
   ],
   "kev_ids": [
@@ -1691,6 +1691,7 @@
     "CVE-2026-131914",
     "CVE-2026-132165",
     "CVE-2026-132224",
+    "CVE-2026-133146",
     "CVE-2026-133275",
     "CVE-2026-133303",
     "CVE-2026-133311",
@@ -1712,8 +1713,10 @@
     "CVE-2026-145705",
     "CVE-2026-145717",
     "CVE-2026-147577",
+    "CVE-2026-151754",
     "CVE-2026-15409",
     "CVE-2026-15410",
+    "CVE-2026-154269",
     "CVE-2026-1603",
     "CVE-2026-16232",
     "CVE-2026-16812",
