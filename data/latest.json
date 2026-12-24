@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T10:39:30.366412+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:47:50.636960+00:00",
   "counts": {
     "nvd_cves": 12,
-    "kev_total": 1863,
+    "kev_total": 1867,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -12,39 +12,39 @@
   },
   "top_cves": [
     {
-      "id": "CVE-2026-146010",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146010",
-      "score": 8.2,
+      "id": "CVE-2026-155368",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368",
+      "score": 7.6,
       "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: fix dummy mapping of overlapping segments An MPTCP socket that has fallen back to TCP"
+      "summary": "Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authent"
     },
     {
-      "id": "CVE-2026-146221",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146221",
-      "score": 8.1,
+      "id": "CVE-2026-146285",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285",
+      "score": 7.5,
       "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tcp: do not pass a BPF reqsk to an MPTCP listener A slab-out-of-bounds write and a panic can"
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: reclaim forward memory after coalescing skbs If MPTCP sockets receive many small segm"
     },
     {
-      "id": "CVE-2026-145930",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930",
-      "score": 7.8,
+      "id": "CVE-2026-146286",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146286",
+      "score": 7.5,
       "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the op"
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge the backlog twice at accept() accept() can permanently overcharge the me"
     },
     {
-      "id": "CVE-2026-146197",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146197",
-      "score": 7.8,
+      "id": "CVE-2026-146287",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146287",
+      "score": 7.5,
       "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: hugetlbfs: fix unmapping folios from private VMAs hugetlb_unmap_file_folio() assumes vm_priv"
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge a shared page twice at accept() accept() of an MPTCP connection that has"
     },
     {
-      "id": "CVE-2026-146206",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146206",
-      "score": 7.7,
+      "id": "CVE-2026-12928",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12928",
+      "score": 7.5,
       "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: openvswitch: make transport checksums writable OVS can still rewrite an IP address afte"
+      "summary": "NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on a"
     }
   ],
   "kev_ids": [
@@ -1682,6 +1682,7 @@
     "CVE-2026-124194",
     "CVE-2026-125160",
     "CVE-2026-125350",
+    "CVE-2026-125615",
     "CVE-2026-12569",
     "CVE-2026-1281",
     "CVE-2026-129243",
@@ -1710,6 +1711,7 @@
     "CVE-2026-142383",
     "CVE-2026-142748",
     "CVE-2026-144435",
+    "CVE-2026-144980",
     "CVE-2026-145459",
     "CVE-2026-145693",
     "CVE-2026-145705",
@@ -1729,6 +1731,8 @@
     "CVE-2026-155111",
     "CVE-2026-155112",
     "CVE-2026-155117",
+    "CVE-2026-156441",
+    "CVE-2026-156442",
     "CVE-2026-1603",
     "CVE-2026-16232",
     "CVE-2026-16812",
