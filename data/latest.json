@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T10:47:50.636960+00:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:56:57.050768+00:00",
   "counts": {
     "nvd_cves": 12,
     "kev_total": 1867,
@@ -11,13 +11,6 @@
     "hn_stories": 10
   },
   "top_cves": [
-    {
-      "id": "CVE-2026-155368",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368",
-      "score": 7.6,
-      "severity": "HIGH",
-      "summary": "Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authent"
-    },
     {
       "id": "CVE-2026-146285",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285",
@@ -45,6 +38,13 @@
       "score": 7.5,
       "severity": "HIGH",
       "summary": "NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on a"
+    },
+    {
+      "id": "CVE-2026-156291",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291",
+      "score": 7.1,
+      "severity": "HIGH",
+      "summary": "Webclaw 0.4.0 before 0.7.4 contains a permissive cross-origin policy vulnerability in webclaw-server that allows any origin to access its local API in open mode"
     }
   ],
   "kev_ids": [
