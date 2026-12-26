@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T10:56:57.050768+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:28:22.546564+00:00",
   "counts": {
     "nvd_cves": 12,
     "kev_total": 1867,
@@ -33,18 +33,18 @@
       "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge a shared page twice at accept() accept() of an MPTCP connection that has"
     },
     {
+      "id": "CVE-2026-160128",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128",
+      "score": 7.5,
+      "severity": "HIGH",
+      "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust"
+    },
+    {
       "id": "CVE-2026-12928",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12928",
       "score": 7.5,
       "severity": "HIGH",
       "summary": "NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on a"
-    },
-    {
-      "id": "CVE-2026-156291",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291",
-      "score": 7.1,
-      "severity": "HIGH",
-      "summary": "Webclaw 0.4.0 before 0.7.4 contains a permissive cross-origin policy vulnerability in webclaw-server that allows any origin to access its local API in open mode"
     }
   ],
   "kev_ids": [
