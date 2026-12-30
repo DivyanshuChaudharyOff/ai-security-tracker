@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T11:28:56.529598+00:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:04:10.863265+00:00",
   "counts": {
     "nvd_cves": 12,
-    "kev_total": 1870,
+    "kev_total": 1874,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -11,27 +11,6 @@
     "hn_stories": 10
   },
   "top_cves": [
-    {
-      "id": "CVE-2026-146285",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285",
-      "score": 7.5,
-      "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: reclaim forward memory after coalescing skbs If MPTCP sockets receive many small segm"
-    },
-    {
-      "id": "CVE-2026-146286",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146286",
-      "score": 7.5,
-      "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge the backlog twice at accept() accept() can permanently overcharge the me"
-    },
-    {
-      "id": "CVE-2026-146287",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146287",
-      "score": 7.5,
-      "severity": "HIGH",
-      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: don't charge a shared page twice at accept() accept() of an MPTCP connection that has"
-    },
     {
       "id": "CVE-2026-160128",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128",
@@ -45,6 +24,27 @@
       "score": 7.5,
       "severity": "HIGH",
       "summary": "NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on a"
+    },
+    {
+      "id": "CVE-2026-158945",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945",
+      "score": 7.1,
+      "severity": "HIGH",
+      "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wi"
+    },
+    {
+      "id": "CVE-2026-158877",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877",
+      "score": 5.5,
+      "severity": "MEDIUM",
+      "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include dir"
+    },
+    {
+      "id": "CVE-2026-162006",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162006",
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "summary": "llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache"
     }
   ],
   "kev_ids": [
@@ -656,6 +656,7 @@
     "CVE-2020-14882",
     "CVE-2020-14883",
     "CVE-2020-15069",
+    "CVE-2020-15175",
     "CVE-2020-15415",
     "CVE-2020-15505",
     "CVE-2020-15999",
@@ -1723,6 +1724,7 @@
     "CVE-2026-146879",
     "CVE-2026-146888",
     "CVE-2026-147577",
+    "CVE-2026-149358",
     "CVE-2026-151754",
     "CVE-2026-152070",
     "CVE-2026-152079",
@@ -1737,6 +1739,7 @@
     "CVE-2026-156441",
     "CVE-2026-156442",
     "CVE-2026-1603",
+    "CVE-2026-161211",
     "CVE-2026-16232",
     "CVE-2026-16812",
     "CVE-2026-1731",
@@ -1834,6 +1837,7 @@
     "CVE-2026-49869",
     "CVE-2026-50522",
     "CVE-2026-50751",
+    "CVE-2026-52728",
     "CVE-2026-5281",
     "CVE-2026-52910",
     "CVE-2026-53266",
