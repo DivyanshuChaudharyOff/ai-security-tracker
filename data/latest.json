@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T11:04:10.863265+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:25:05.335343+00:00",
   "counts": {
     "nvd_cves": 12,
-    "kev_total": 1874,
+    "kev_total": 1882,
     "kev_recent": 8,
     "kev_ai_matches": 0,
     "osv_advisories": 0,
@@ -12,6 +12,20 @@
   },
   "top_cves": [
     {
+      "id": "CVE-2026-157840",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() lo"
+    },
+    {
+      "id": "CVE-2026-157805",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157805",
+      "score": 8.8,
+      "severity": "HIGH",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: vdpa/mlx5: Bound the KLM count of the user MR create_user_mr() builds one indirect MKey that"
+    },
+    {
       "id": "CVE-2026-160128",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128",
       "score": 7.5,
@@ -19,32 +33,18 @@
       "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust"
     },
     {
-      "id": "CVE-2026-12928",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12928",
+      "id": "CVE-2026-157796",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157796",
       "score": 7.5,
       "severity": "HIGH",
-      "summary": "NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on a"
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: stop resending data to a peer that fell back recv() on an established MPTCP connectio"
     },
     {
-      "id": "CVE-2026-158945",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945",
-      "score": 7.1,
+      "id": "CVE-2026-157799",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157799",
+      "score": 7.5,
       "severity": "HIGH",
-      "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wi"
-    },
-    {
-      "id": "CVE-2026-158877",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877",
-      "score": 5.5,
-      "severity": "MEDIUM",
-      "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include dir"
-    },
-    {
-      "id": "CVE-2026-162006",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162006",
-      "score": 5.3,
-      "severity": "MEDIUM",
-      "summary": "llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache"
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mptcp: drop non-MP_JOIN cookie ACKs on PM listeners With SYN cookies enabled, a port-based M"
     }
   ],
   "kev_ids": [
@@ -1657,6 +1657,8 @@
     "CVE-2026-10520",
     "CVE-2026-105519",
     "CVE-2026-106931",
+    "CVE-2026-107101",
+    "CVE-2026-107105",
     "CVE-2026-109618",
     "CVE-2026-109619",
     "CVE-2026-110447",
@@ -1702,6 +1704,7 @@
     "CVE-2026-133469",
     "CVE-2026-133968",
     "CVE-2026-1340",
+    "CVE-2026-13403",
     "CVE-2026-134624",
     "CVE-2026-136716",
     "CVE-2026-136858",
@@ -1725,6 +1728,7 @@
     "CVE-2026-146888",
     "CVE-2026-147577",
     "CVE-2026-149358",
+    "CVE-2026-149566",
     "CVE-2026-151754",
     "CVE-2026-152070",
     "CVE-2026-152079",
@@ -1739,6 +1743,9 @@
     "CVE-2026-156441",
     "CVE-2026-156442",
     "CVE-2026-1603",
+    "CVE-2026-160616",
+    "CVE-2026-160618",
+    "CVE-2026-160619",
     "CVE-2026-161211",
     "CVE-2026-16232",
     "CVE-2026-16812",
@@ -1915,6 +1922,7 @@
     "CVE-2026-93616",
     "CVE-2026-93952",
     "CVE-2026-94127",
+    "CVE-2026-94182",
     "CVE-2026-9586",
     "CVE-2026-96652",
     "CVE-2026-96654",
