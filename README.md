@@ -28,7 +28,7 @@ A GitHub Action (`daily-digest`) runs at **03:30 UTC daily** (~9:00 AM IST):
 No API keys required — all sources are free public feeds.
 
 <!-- REPORTS:START -->
-- [`2027-01-01`](reports/2027-01-01.md)
+- [`2027-01-02`](reports/2027-01-02.md)
 <!-- REPORTS:END -->
 
 ## Running locally
